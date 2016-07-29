@@ -1,4 +1,5 @@
 * [Getting Started](https://github.com/pip-webui/pip-webui-sample)
 * [User Guide](https://github.com/pip-webui/pip-webui/blob/master/doc/UsersGuide.md)
+* [Frequently Asked Questions](https://github.com/pip-webui/pip-webui/wiki/Frequently-Asked-Questions)
 * [Development Guide](https://github.com/pip-webui/pip-webui/blob/master/doc/DevelopersGuide.md)
 * [Contributing to Pip.WebUI](https://github.com/pip-webui/pip-webui/blob/master/doc/Contributing.md)
