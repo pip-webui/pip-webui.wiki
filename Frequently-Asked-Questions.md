@@ -1,4 +1,4 @@
-* Q: What browsers are supported?
+Q: What browsers are supported?
   - A: Most major browsers that support HTML5 should work with Pip.WebUI. We are testing the framework with IE11+, Edge, Chrome, Firebox, Safari. In Chrome it works "almost ideally", Firefox is the most closest to Chrome, Safari has some issues with animations and handling clicks (or not handling them), IE and Edge are extremely slow. But the issues we see are not that critical. We trace most of them to underlying implementation of Angular Material controls. Hopefully, new releases of that wonderful library will fix those issues
 
 Q: What devices are supported?
